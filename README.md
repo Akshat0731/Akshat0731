@@ -1,13 +1,20 @@
-<h1 align="center">AKSHAT CHAUHAN</h1>
- 
-<p align="center"><b>FULL-STACK DEVELOPER · AI/ML ENTHUSIAST</b></p>
- 
 <p align="center">
-  <a href="https://github.com/Akshat0731"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Akshat0731-2D333B?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/akshat-chauhan-8969372b6"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <img alt="AKSHAT CHAUHAN - Full-Stack Developer | AI/ML Enthusiast" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:8957E5&height=230&section=header&text=AKSHAT%20CHAUHAN&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%2FML%20ENTHUSIAST&descSize=17&descAlignY=60&descColor=A5D6FF&animation=fadeIn" width="100%" />
 </p>
  
----
+<p align="center">
+  <img alt="Building Modern Web Applications | Exploring Artificial Intelligence" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Exploring+Artificial+Intelligence;Learning+Through+Real-World+Projects" />
+</p>
+ 
+<p align="center">
+  <a href="https://github.com/Akshat0731"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Akshat0731-1F6FEB?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/akshat-chauhan-8969372b6"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <img alt="Focus: MERN and AI/ML" src="https://img.shields.io/badge/Focus-MERN%20%7C%20AI%2FML-8957E5?style=for-the-badge" />
+</p>
+ 
+<p align="center">
+  <img alt="ABOUT ME" src="https://capsule-render.vercel.app/api?type=rect&color=0:1F6FEB,100:8957E5&height=48&section=header&text=ABOUT%20ME&fontSize=22&fontColor=FFFFFF" width="100%" />
+</p>
  
 <h2 align="center">Building for the web. Exploring AI.</h2>
  
@@ -25,9 +32,9 @@
 > [!NOTE]
 > Building full-stack apps with the MERN stack, working with Java, JavaScript and Python, and exploring Machine Learning to create practical, real-world software.
  
----
- 
-## Technologies
+<p align="center">
+  <img alt="TECHNOLOGIES" src="https://capsule-render.vercel.app/api?type=rect&color=0:1F6FEB,100:8957E5&height=48&section=header&text=TECHNOLOGIES&fontSize=22&fontColor=FFFFFF" width="100%" />
+</p>
  
 **Languages**
  
@@ -59,23 +66,23 @@
  
 <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-2D333B?style=for-the-badge&logo=github&logoColor=white" /> <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" /> <img alt="Hoppscotch" src="https://img.shields.io/badge/Hoppscotch-09090B?style=for-the-badge&logo=hoppscotch&logoColor=white" />
  
----
+<p align="center">
+  <img alt="CORE KNOWLEDGE" src="https://capsule-render.vercel.app/api?type=rect&color=0:1F6FEB,100:8957E5&height=48&section=header&text=CORE%20KNOWLEDGE&fontSize=22&fontColor=FFFFFF" width="100%" />
+</p>
  
-## Core Knowledge
+| Area             | Concepts                                         |
+| :--------------- | :----------------------------------------------- |
+| Programming      | `Object-Oriented Programming`                    |
+| DSA              | `Arrays` `Strings` `Searching` `Sorting`         |
+| Web Development  | `MERN` `REST APIs` `CRUD`                        |
+| Backend          | `Authentication` `Authorization` `Middleware`    |
+| Database         | `DBMS` `SQL` `MongoDB`                           |
+| Networking       | `HTTP` `WebSockets` `Client-Server Architecture` |
+| Machine Learning | `Regression` `Classification` `Clustering`       |
  
-| Area             | Concepts                                                              |
-| :--------------- | :-------------------------------------------------------------------- |
-| Programming      | `Object-Oriented Programming`                                         |
-| DSA              | `Arrays` `Strings` `Searching` `Sorting`                              |
-| Web Development  | `MERN` `REST APIs` `CRUD`                                             |
-| Backend          | `Authentication` `Authorization` `Middleware`                         |
-| Database         | `DBMS` `SQL` `MongoDB`                                                |
-| Networking       | `HTTP` `WebSockets` `Client-Server Architecture`                      |
-| Machine Learning | `Regression` `Classification` `Clustering`                            |
- 
----
- 
-## Featured Projects
+<p align="center">
+  <img alt="FEATURED PROJECTS" src="https://capsule-render.vercel.app/api?type=rect&color=0:1F6FEB,100:8957E5&height=48&section=header&text=FEATURED%20PROJECTS&fontSize=22&fontColor=FFFFFF" width="100%" />
+</p>
  
 <table>
   <tr>
@@ -107,15 +114,21 @@
       <p><i>Final-Year Research Project</i></p>
       <p>A system designed to identify manipulated media through audio and video analysis. <b>My contribution:</b> Audio Deepfake Detection.</p>
       <p><code>Python</code> <code>XLS-R</code> <code>Audio Classification</code> <code>Deep Learning</code></p>
+      <a href="https://github.com/devpatelce2/DeepFake-Detection"><b>View project →</b></a>
     </td>
   </tr>
 </table>
  
----
+<p align="center">
+  <img alt="CONNECT" src="https://capsule-render.vercel.app/api?type=rect&color=0:1F6FEB,100:8957E5&height=48&section=header&text=CONNECT&fontSize=22&fontColor=FFFFFF" width="100%" />
+</p>
  
 <p align="center">
   <a href="https://github.com/Akshat0731"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://linkedin.com/in/akshat-chauhan-8969372b6"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
-
  
+<p align="center">
+  <img alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:8957E5,50:1F6FEB,100:0D1117&height=110&section=footer" width="100%" />
+</p>
+
