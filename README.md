@@ -1,133 +1,121 @@
-\<!-- ================= HEADER ================= -->
-
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=190&section=header&text=AKSHAT%20CHAUHAN&fontSize=46&fontColor=58A6FF&fontAlignY=40&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%2FML%20ENTHUSIAST&descSize=15&descAlignY=65&descColor=C9D1D9](https://capsule-render.vercel.app/api?type=rect\&color=0D1117\&height=190\&section=header\&text=AKSHAT%20CHAUHAN\&fontSize=46\&fontColor=58A6FF\&fontAlignY=40\&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%2FML%20ENTHUSIAST\&descSize=15\&descAlignY=65\&descColor=C9D1D9)" width="100%" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+Modern+Web+Applications;Exploring+Artificial+Intelligence;Learning+Through+Real-World+Projects](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&pause=1200\&color=58A6FF\&center=true\&vCenter=true\&width=600\&lines=Building+Modern+Web+Applications;Exploring+Artificial+Intelligence;Learning+Through+Real-World+Projects)" />
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/Akshat0731](https://github.com/Akshat0731)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Akshat0731-161B22?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-Akshat0731-161B22?style=flat-square\&logo=github)" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Focus-MERN%20%7C%20AI%2FML-161B22?style=flat-square](https://img.shields.io/badge/Focus-MERN%20%7C%20AI%2FML-161B22?style=flat-square)" />
-\</p>
-
+<h1 align="center">AKSHAT CHAUHAN</h1>
+ 
+<p align="center"><b>FULL-STACK DEVELOPER · AI/ML ENTHUSIAST</b></p>
+ 
+<p align="center">
+  <a href="https://github.com/Akshat0731"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Akshat0731-2D333B?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/akshat-chauhan-8969372b6"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
+ 
 ---
-
-## 01 / ABOUT ME
-
-Computer Engineering student at SCET, Surat, passionate about Full-Stack Development, Software Engineering and Artificial Intelligence.
-
-- Building full-stack applications using the MERN stack.
-- Working with Java, JavaScript and Python.
-- Exploring Machine Learning and AI applications.
-- Interested in developing practical, real-world software solutions.
-
+ 
+<h2 align="center">Building for the web. Exploring AI.</h2>
+ 
+<p align="center">
+  Computer Engineering student at SCET, Surat, focused on building scalable web applications<br/>
+  and exploring intelligent solutions with Machine Learning.
+</p>
+ 
+<p align="center">
+  <img alt="MERN Stack" src="https://img.shields.io/badge/MERN_Stack-1F6FEB?style=for-the-badge" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-238636?style=for-the-badge" />
+  <img alt="Machine Learning" src="https://img.shields.io/badge/Machine_Learning-8957E5?style=for-the-badge" />
+</p>
+ 
+> [!NOTE]
+> Building full-stack apps with the MERN stack, working with Java, JavaScript and Python, and exploring Machine Learning to create practical, real-world software.
+ 
 ---
-
-## 02 / TECH STACK
-
-### Programming Languages
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,js,python,c&theme=dark](https://skillicons.dev/icons?i=java,js,python,c\&theme=dark)" />
-\</p>
-
-`Java` `JavaScript` `Python` `C`
-
-### Frontend Development
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap&theme=dark](https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap\&theme=dark)" />
-\</p>
-
-`HTML5` `CSS3` `React.js` `Tailwind CSS` `Bootstrap`
-
-### Backend Development
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express&theme=dark](https://skillicons.dev/icons?i=nodejs,express\&theme=dark)" />
-\</p>
-
-`Node.js` `Express.js` `REST APIs` `EJS`
-
-### Databases
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mongodb,mysql&theme=dark](https://skillicons.dev/icons?i=mongodb,mysql\&theme=dark)" /> \</p>
-
-`MongoDB` `Mongoose` `MySQL` `SQL`
-
-### AI & Machine Learning
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python&theme=dark](https://skillicons.dev/icons?i=python\&theme=dark)" /> \</p>
-
+ 
+## Technologies
+ 
+**Languages**
+ 
+<img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" /> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /> <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+ 
+**Frontend**
+ 
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /> <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" /> <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+ 
+**Backend**
+ 
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" /> <img alt="Express.js" src="https://img.shields.io/badge/Express.js-2D333B?style=for-the-badge&logo=express&logoColor=white" /> <img alt="REST APIs" src="https://img.shields.io/badge/REST_APIs-1F6FEB?style=for-the-badge" /> <img alt="EJS" src="https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logoColor=black" />
+ 
+**Databases**
+ 
+<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" /> <img alt="Mongoose" src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge" /> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /> <img alt="SQL" src="https://img.shields.io/badge/SQL-2D333B?style=for-the-badge" />
+ 
+**AI and Machine Learning**
+ 
+<img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" /> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" /> <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" /> <img alt="Scikit-learn" src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+ 
 | Category        | Skills                                      |
 | :-------------- | :------------------------------------------ |
-| Libraries       | NumPy, Pandas, Matplotlib                   |
-| Framework       | Scikit-learn                                |
 | Data Processing | Data Cleaning, Preprocessing, Visualization |
 | Algorithms      | Regression, Classification, Clustering      |
 | Deep Learning   | Neural Networks, CNN Fundamentals           |
-
-### Developer Tools
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman\&theme=dark)" /> \</p>
-
-`Git` `GitHub` `VS Code` `Hoppscotch` `API Testing`
-
+ 
+**Developer Tools**
+ 
+<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-2D333B?style=for-the-badge&logo=github&logoColor=white" /> <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" /> <img alt="Hoppscotch" src="https://img.shields.io/badge/Hoppscotch-09090B?style=for-the-badge&logo=hoppscotch&logoColor=white" />
+ 
 ---
-
-## 03 / CORE KNOWLEDGE
-
-| Area             | Concepts                                     |
-| :--------------- | :------------------------------------------- |
-| Programming      | Object-Oriented Programming                  |
-| DSA              | Arrays, Strings, Searching, Sorting          |
-| Web Development  | MERN, REST APIs, CRUD                        |
-| Backend          | Authentication, Authorization, Middleware    |
-| Database         | DBMS, SQL, MongoDB                           |
-| Networking       | HTTP, WebSockets, Client-Server Architecture |
-| Machine Learning | Regression, Classification, Clustering       |
-
+ 
+## Core Knowledge
+ 
+| Area             | Concepts                                                              |
+| :--------------- | :-------------------------------------------------------------------- |
+| Programming      | `Object-Oriented Programming`                                         |
+| DSA              | `Arrays` `Strings` `Searching` `Sorting`                              |
+| Web Development  | `MERN` `REST APIs` `CRUD`                                             |
+| Backend          | `Authentication` `Authorization` `Middleware`                         |
+| Database         | `DBMS` `SQL` `MongoDB`                                                |
+| Networking       | `HTTP` `WebSockets` `Client-Server Architecture`                      |
+| Machine Learning | `Regression` `Classification` `Clustering`                            |
+ 
 ---
-
-## 04 / FEATURED PROJECTS
-
-\<table>   \<tr>     \<td width="50%" valign="top">       \<h3>MeetOra\</h3>       \<p>Real-Time Video Conferencing Platform\</p>       \<p>A full-stack application featuring video communication and real-time interactions.\</p>       \<p>\<strong>Technologies\</strong>\</p>       \<p>React · Node.js · Express · MongoDB · Socket.IO · WebRTC\</p>       \<a href="[https://github.com/Akshat0731/Meetora-Real-Time-Video-Conferencing-Platform](https://github.com/Akshat0731/Meetora-Real-Time-Video-Conferencing-Platform)">VIEW PROJECT →\</a>     \</td>     \<td width="50%" valign="top">       \<h3>TripNest\</h3>       \<p>Travel Stay Platform\</p>       \<p>An Airbnb-inspired platform for discovering, listing and managing travel accommodations.\</p>       \<p>\<strong>Technologies\</strong>\</p>       \<p>Node.js · Express · MongoDB · EJS · Passport.js · Cloudinary\</p>       \<a href="[https://github.com/Akshat0731/TripNest-Airbnb-Inspired-Travel-Stay-Platform](https://github.com/Akshat0731/TripNest-Airbnb-Inspired-Travel-Stay-Platform)">VIEW PROJECT →\</a>     \</td>   \</tr>   \<tr>     \<td width="50%" valign="top">       \<h3>LearnHub\</h3>       \<p>Student Learning Platform\</p>       \<p>A learning platform with educational content, progress tracking, feedback and administrative analytics.\</p>       \<p>\<strong>Technologies\</strong>\</p>       \<p>MERN Stack · Chart.js\</p>       \<a href="[https://github.com/Akshat0731/LearnHub-Student-Learning-Platform](https://github.com/Akshat0731/LearnHub-Student-Learning-Platform)">VIEW PROJECT →\</a>     \</td>     \<td width="50%" valign="top">       \<h3>Multimodal Deepfake Detection\</h3>       \<p>Final-Year Research Project\</p>       \<p>A system designed to identify manipulated media through audio and video analysis.\</p>       \<p>\<strong>My Contribution\</strong>\</p>       \<p>Audio Deepfake Detection\</p>       \<p>\<strong>Technologies\</strong>\</p>       \<p>Python · XLS-R · Audio Classification · Deep Learning\</p>     \</td>   \</tr> \</table>
-
+ 
+## Featured Projects
+ 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>MeetOra</h3>
+      <p><i>Real-Time Video Conferencing Platform</i></p>
+      <p>A full-stack application featuring video communication and real-time interactions.</p>
+      <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Socket.IO</code> <code>WebRTC</code></p>
+      <a href="https://github.com/Akshat0731/Meetora-Real-Time-Video-Conferencing-Platform"><b>View project →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>TripNest</h3>
+      <p><i>Travel Stay Platform</i></p>
+      <p>An Airbnb-inspired platform for discovering, listing and managing travel accommodations.</p>
+      <p><code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>EJS</code> <code>Passport.js</code> <code>Cloudinary</code></p>
+      <a href="https://github.com/Akshat0731/TripNest-Airbnb-Inspired-Travel-Stay-Platform"><b>View project →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>LearnHub</h3>
+      <p><i>Student Learning Platform</i></p>
+      <p>A learning platform with educational content, progress tracking, feedback and administrative analytics.</p>
+      <p><code>MERN Stack</code> <code>Chart.js</code></p>
+      <a href="https://github.com/Akshat0731/LearnHub-Student-Learning-Platform"><b>View project →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Multimodal Deepfake Detection</h3>
+      <p><i>Final-Year Research Project</i></p>
+      <p>A system designed to identify manipulated media through audio and video analysis. <b>My contribution:</b> Audio Deepfake Detection.</p>
+      <p><code>Python</code> <code>XLS-R</code> <code>Audio Classification</code> <code>Deep Learning</code></p>
+    </td>
+  </tr>
+</table>
+ 
 ---
+ 
+<p align="center">
+  <a href="https://github.com/Akshat0731"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/akshat-chauhan-8969372b6"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
 
-## 05 / GITHUB ANALYTICS
-
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Akshat0731&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Akshat0731\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Akshat0731&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Akshat0731\&layout=compact\&theme=github_dark\&hide_border=true)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img width="85%" src="[https://streak-stats.demolab.com?user=Akshat0731&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=Akshat0731\&theme=github-dark-blue\&hide_border=true)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Akshat0731&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Akshat0731\&theme=github-compact\&hide_border=true\&area=true)" />
-\</p>
-
----
-
-## 06 / CONNECT
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/Akshat0731](https://github.com/Akshat0731)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="https://linkedin.com/in/akshat-chauhan-8969372b6">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=65&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0D1117\&height=65\&section=footer)" width="100%" />
-\</p>
+ 
